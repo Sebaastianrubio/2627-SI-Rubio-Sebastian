@@ -1,8 +1,8 @@
 {
   "README.md": {
-    "mtime": 1798708506.9774306,
-    "seen": 1798709387.9010391,
-    "ast_hash": "f09176bec029a309c968e13dee9653e8",
+    "mtime": 1798710852.1496525,
+    "seen": 1798710864.2893343,
+    "ast_hash": "2cb4c8f3ddfe20fca048d0e1f0b4c9c7",
     "semantic_hash": ""
   },
   "entregas/README.md": {
@@ -33,6 +33,24 @@
     "mtime": 1798708508.0808282,
     "seen": 1798709387.9010391,
     "ast_hash": "6b47e5e16af73c7fa80bfb0d4b4e25ae",
+    "semantic_hash": ""
+  },
+  "guia/INSTRUCCIONES_BASE_ESTUDIANTES.md": {
+    "mtime": 1798710837.1802042,
+    "seen": 1798710864.2893343,
+    "ast_hash": "7e72e7bcc328b94bf54734672babd5b0",
+    "semantic_hash": ""
+  },
+  "guia/INSTRUCCIONES_ENTREGA_01_ESTUDIANTES.md": {
+    "mtime": 1798710837.4805994,
+    "seen": 1798710864.2893343,
+    "ast_hash": "3ba2eb8e0ad8e07739938bd5e4f0a870",
+    "semantic_hash": ""
+  },
+  "guia/Guia_Practicas_01_Seguridad_Informatica.pdf": {
+    "mtime": 1798710838.080395,
+    "seen": 1798710864.2893343,
+    "ast_hash": "081ae94609386aaec2832a2e6e002f77",
     "semantic_hash": ""
   }
 }
