@@ -6,10 +6,10 @@ Proyecto de la **Guía de Prácticas #01** de la asignatura **Seguridad Informá
 
 ## Estado Actual del Proyecto
 
-- **Organización / caso de estudio:** *Pendiente de definir* (aún no se ha elegido la empresa real o ficticia con la que se trabajará).
+- **Organización / caso de estudio (ficticio):** **Clínica Ambulatoria Amazónica SaludIntegral S.A.** (Puyo, Pastaza, Ecuador — escenario académico ficticio).
 - **Guía oficial PDF:** Analizada y almacenada en [`guia/Guia_Practicas_01_Seguridad_Informatica.pdf`](./guia/Guia_Practicas_01_Seguridad_Informatica.pdf).
 - **Memoria persistente (`Graphify`):** Configurada e inicializada en `graphify-out/` (reglas en `.agents/rules/graphify.md`, workflow en `.agents/workflows/graphify.md`, wiki en `graphify-out/wiki/` y hooks de Git instalados).
-- **Actividades técnicas:** Sin ejecutar aún (fase de configuración base completada).
+- **Avance actual:** **Entrega 01** (Secciones 1, 2 y 3) completada documentalmente; pendiente grabar/enlazar el video (5–7 min) y subir a GitHub.
 
 ---
 
@@ -41,9 +41,9 @@ Proyecto de la **Guía de Prácticas #01** de la asignatura **Seguridad Informá
 Las actividades se distribuyen en **4 entregas acumulativas e incrementales**:
 
 ### Entrega 01 — Fundamentos y Riesgos (`entregas/entrega-01-fundamentos-y-riesgos/`)
-- [ ] **Sección 1:** Caracterización del entorno organizacional y activos de información (contexto, inventario de activos, clasificación CID y diagrama general).
-- [ ] **Sección 2:** Análisis de fundamentos, modelos y estándares de seguridad informática (CID, autenticación, autorización, trazabilidad, no repudio, continuidad; ISO/IEC 27001/27002, NIST; controles físicos/lógicos).
-- [ ] **Sección 3:** Gestión del riesgo, amenazas y vulnerabilidades (amenazas internas/externas, perfil de atacantes, matriz básica de riesgos y priorización).
+- [x] **Sección 1:** Caracterización del entorno organizacional y activos de información (contexto, 15 activos CID y diagrama general en Mermaid + `.drawio`).
+- [x] **Sección 2:** Análisis de fundamentos, modelos y estándares de seguridad informática (8 conceptos, ISO/IEC 27001/27002:2022, NIST CSF 2.0, CIS v8 IG1, 10 medidas).
+- [x] **Sección 3:** Gestión del riesgo, amenazas y vulnerabilidades (11 amenazas, 7 atacantes, matriz 5×5 con 14 riesgos, mapa de calor y priorización por horizontes).
 
 ### Entrega 02 — Seguridad Web (`entregas/entrega-02-seguridad-web/`)
 - [ ] **Sección 4:** Seguridad para sistemas web (escenario web, arquitectura, superficie de ataque, vulnerabilidades OWASP, práctica controlada con Juice Shop/DVWA/WebGoat + OWASP ZAP/Burp Suite Community, controles de desarrollo seguro).

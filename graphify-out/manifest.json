@@ -1,8 +1,8 @@
 {
   "README.md": {
-    "mtime": 1798710852.1496525,
-    "seen": 1798710864.2893343,
-    "ast_hash": "2cb4c8f3ddfe20fca048d0e1f0b4c9c7",
+    "mtime": 1798712076.0441978,
+    "seen": 1798712089.3570867,
+    "ast_hash": "ffcabd2adc041349b78341eed978a964",
     "semantic_hash": ""
   },
   "entregas/README.md": {
@@ -12,9 +12,9 @@
     "semantic_hash": ""
   },
   "entregas/entrega-01-fundamentos-y-riesgos/README.md": {
-    "mtime": 1798708507.390412,
-    "seen": 1798709387.9010391,
-    "ast_hash": "d0d667eb66d69c264d220980cf7864da",
+    "mtime": 1798712075.798697,
+    "seen": 1798712089.3570867,
+    "ast_hash": "df93df72115f5e594b0f4b2ef710b8a6",
     "semantic_hash": ""
   },
   "entregas/entrega-02-seguridad-web/README.md": {
@@ -51,6 +51,66 @@
     "mtime": 1798710838.080395,
     "seen": 1798710864.2893343,
     "ast_hash": "081ae94609386aaec2832a2e6e002f77",
+    "semantic_hash": ""
+  },
+  "entregas/entrega-01-fundamentos-y-riesgos/documento/INFORME_AVANCE_01_UEA.md": {
+    "mtime": 1798712018.670138,
+    "seen": 1798712089.3570867,
+    "ast_hash": "abf594689bbc7629c7c3a73ffe415961",
+    "semantic_hash": ""
+  },
+  "entregas/entrega-01-fundamentos-y-riesgos/evidencias/01_contexto_organizacional.md": {
+    "mtime": 1798711937.6359186,
+    "seen": 1798712089.3570867,
+    "ast_hash": "23d01ae65ca4e1e2d72651d99e7941aa",
+    "semantic_hash": ""
+  },
+  "entregas/entrega-01-fundamentos-y-riesgos/evidencias/02_inventario_y_clasificacion_activos_cid.md": {
+    "mtime": 1798711937.880281,
+    "seen": 1798712089.3570867,
+    "ast_hash": "9ef574a4517a33c3cce28626330c0252",
+    "semantic_hash": ""
+  },
+  "entregas/entrega-01-fundamentos-y-riesgos/evidencias/03_diagrama_general_entorno_inicial.md": {
+    "mtime": 1798711938.1401465,
+    "seen": 1798712089.3570867,
+    "ast_hash": "a099a8c958acd0435af05cfeec087844",
+    "semantic_hash": ""
+  },
+  "entregas/entrega-01-fundamentos-y-riesgos/evidencias/04_tablas_controles_y_matriz_riesgos.md": {
+    "mtime": 1798711981.4496229,
+    "seen": 1798712089.3570867,
+    "ast_hash": "7b030dfe5663d092602f6d255c618dba",
+    "semantic_hash": ""
+  },
+  "entregas/entrega-01-fundamentos-y-riesgos/evidencias/05_registro_procedencia_datos.md": {
+    "mtime": 1798711938.3788877,
+    "seen": 1798712089.3570867,
+    "ast_hash": "012bb20903310f7a503f3f8a234caec4",
+    "semantic_hash": ""
+  },
+  "entregas/entrega-01-fundamentos-y-riesgos/guion-video/GUION_EXPOSICION_AVANCE_01.md": {
+    "mtime": 1798712019.1625793,
+    "seen": 1798712089.3570867,
+    "ast_hash": "96e36bbe50c3efe03665b5607b6d3651",
+    "semantic_hash": ""
+  },
+  "entregas/entrega-01-fundamentos-y-riesgos/presentacion/DIAPOSITIVAS_AVANCE_01.md": {
+    "mtime": 1798712018.8903444,
+    "seen": 1798712089.3570867,
+    "ast_hash": "b55a6c351c4128c8d518cc5fac378a83",
+    "semantic_hash": ""
+  },
+  "entregas/entrega-01-fundamentos-y-riesgos/documento/INFORME_AVANCE_01_UEA.pdf": {
+    "mtime": 1798712059.770422,
+    "seen": 1798712089.3570867,
+    "ast_hash": "131f88d65f14c04b89aa3b0c6d9e29fb",
+    "semantic_hash": ""
+  },
+  "entregas/entrega-01-fundamentos-y-riesgos/presentacion/DIAPOSITIVAS_AVANCE_01.pdf": {
+    "mtime": 1798712062.3011544,
+    "seen": 1798712089.3570867,
+    "ast_hash": "6b01a296406791fbba2cd9ede348650f",
     "semantic_hash": ""
   }
 }
