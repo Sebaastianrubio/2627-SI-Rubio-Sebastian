@@ -1,7 +1,7 @@
 {
   "README.md": {
-    "mtime": 1798712076.0441978,
-    "seen": 1798712089.3570867,
+    "mtime": 1798712159.838212,
+    "seen": 1798814259.313275,
     "ast_hash": "ffcabd2adc041349b78341eed978a964",
     "semantic_hash": ""
   },
@@ -96,21 +96,21 @@
     "semantic_hash": ""
   },
   "entregas/entrega-01-fundamentos-y-riesgos/presentacion/DIAPOSITIVAS_AVANCE_01.md": {
-    "mtime": 1798712018.8903444,
-    "seen": 1798712089.3570867,
-    "ast_hash": "b55a6c351c4128c8d518cc5fac378a83",
+    "mtime": 1798814205.4087842,
+    "seen": 1798814259.313275,
+    "ast_hash": "6e68f9c1d10f15e56f663ccf2316c4c9",
     "semantic_hash": ""
   },
   "entregas/entrega-01-fundamentos-y-riesgos/documento/INFORME_AVANCE_01_UEA.pdf": {
-    "mtime": 1798712059.770422,
-    "seen": 1798712089.3570867,
-    "ast_hash": "131f88d65f14c04b89aa3b0c6d9e29fb",
+    "mtime": 1798814237.8988476,
+    "seen": 1798814259.313275,
+    "ast_hash": "2f8f1aa9cb0bbc21115899c9a6c294ce",
     "semantic_hash": ""
   },
   "entregas/entrega-01-fundamentos-y-riesgos/presentacion/DIAPOSITIVAS_AVANCE_01.pdf": {
-    "mtime": 1798712062.3011544,
-    "seen": 1798712089.3570867,
-    "ast_hash": "6b01a296406791fbba2cd9ede348650f",
+    "mtime": 1798814240.7282753,
+    "seen": 1798814259.313275,
+    "ast_hash": "3326e1c6ca68682a6f45d4a8314b5b81",
     "semantic_hash": ""
   }
 }
