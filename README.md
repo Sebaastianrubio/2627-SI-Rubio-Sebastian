@@ -9,7 +9,7 @@ Proyecto de la **Guía de Prácticas #01** de la asignatura **Seguridad Informá
 - **Organización / caso de estudio (ficticio):** **Clínica Ambulatoria Amazónica SaludIntegral S.A.** (Puyo, Pastaza, Ecuador — escenario académico ficticio).
 - **Guía oficial PDF:** Analizada y almacenada en [`guia/Guia_Practicas_01_Seguridad_Informatica.pdf`](./guia/Guia_Practicas_01_Seguridad_Informatica.pdf).
 - **Memoria persistente (`Graphify`):** Configurada e inicializada en `graphify-out/` (reglas en `.agents/rules/graphify.md`, workflow en `.agents/workflows/graphify.md`, wiki en `graphify-out/wiki/` y hooks de Git instalados).
-- **Avance actual:** **Entrega 01** (Secciones 1, 2 y 3) completada documentalmente; pendiente grabar/enlazar el video (5–7 min) y subir a GitHub.
+- **Avance actual:** **Entrega 01** (Secciones 1, 2 y 3) completada con materiales y video enlazado en [`entregas/entrega-01-fundamentos-y-riesgos/`](./entregas/entrega-01-fundamentos-y-riesgos/).
 
 ---
 

@@ -1,8 +1,8 @@
 {
   "README.md": {
-    "mtime": 1798712159.838212,
-    "seen": 1798814259.313275,
-    "ast_hash": "ffcabd2adc041349b78341eed978a964",
+    "mtime": 1798874791.5809677,
+    "seen": 1798874843.9965122,
+    "ast_hash": "09bcb81b5ce974a4ef8480d5ceec9165",
     "semantic_hash": ""
   },
   "entregas/README.md": {
@@ -12,9 +12,9 @@
     "semantic_hash": ""
   },
   "entregas/entrega-01-fundamentos-y-riesgos/README.md": {
-    "mtime": 1798712075.798697,
-    "seen": 1798712089.3570867,
-    "ast_hash": "df93df72115f5e594b0f4b2ef710b8a6",
+    "mtime": 1798874790.8828433,
+    "seen": 1798874843.9965122,
+    "ast_hash": "d6a6d453e09aae649e32400909af0ef1",
     "semantic_hash": ""
   },
   "entregas/entrega-02-seguridad-web/README.md": {
@@ -54,9 +54,9 @@
     "semantic_hash": ""
   },
   "entregas/entrega-01-fundamentos-y-riesgos/documento/INFORME_AVANCE_01_UEA.md": {
-    "mtime": 1798712018.670138,
-    "seen": 1798712089.3570867,
-    "ast_hash": "abf594689bbc7629c7c3a73ffe415961",
+    "mtime": 1798874791.3463838,
+    "seen": 1798874843.9965122,
+    "ast_hash": "1d99ad5b5d191a2012f781cee264b201",
     "semantic_hash": ""
   },
   "entregas/entrega-01-fundamentos-y-riesgos/evidencias/01_contexto_organizacional.md": {
@@ -96,21 +96,21 @@
     "semantic_hash": ""
   },
   "entregas/entrega-01-fundamentos-y-riesgos/presentacion/DIAPOSITIVAS_AVANCE_01.md": {
-    "mtime": 1798814205.4087842,
-    "seen": 1798814259.313275,
-    "ast_hash": "6e68f9c1d10f15e56f663ccf2316c4c9",
+    "mtime": 1798874791.1036077,
+    "seen": 1798874843.9965122,
+    "ast_hash": "6f07b48e0eef91dd8f82047f4d22ed7a",
     "semantic_hash": ""
   },
   "entregas/entrega-01-fundamentos-y-riesgos/documento/INFORME_AVANCE_01_UEA.pdf": {
-    "mtime": 1798814237.8988476,
-    "seen": 1798814259.313275,
-    "ast_hash": "2f8f1aa9cb0bbc21115899c9a6c294ce",
+    "mtime": 1798874821.1834893,
+    "seen": 1798874843.9965122,
+    "ast_hash": "fd266de1e502638c654b9dc20df53b10",
     "semantic_hash": ""
   },
   "entregas/entrega-01-fundamentos-y-riesgos/presentacion/DIAPOSITIVAS_AVANCE_01.pdf": {
-    "mtime": 1798814240.7282753,
-    "seen": 1798814259.313275,
-    "ast_hash": "3326e1c6ca68682a6f45d4a8314b5b81",
+    "mtime": 1798874823.386747,
+    "seen": 1798874843.9965122,
+    "ast_hash": "cc9a92b525152a4e8240db3ee88516dc",
     "semantic_hash": ""
   }
 }

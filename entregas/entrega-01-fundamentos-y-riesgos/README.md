@@ -1,6 +1,6 @@
 # Entrega 01 — Fundamentos, Entorno Organizacional y Gestión de Riesgos
 
-> **Estado:** ✅ Materiales completos (solo falta grabar y enlazar el video) · **Cierre EVA:** domingo **3 de enero de 2027, 23:59** · **Valor:** 10 puntos (PII–APE).
+> **Estado:** ✅ Materiales y video completos · **Cierre EVA:** domingo **3 de enero de 2027, 23:59** · **Valor:** 10 puntos (PII–APE).
 > **Caso de estudio (100 % ficticio):** **Clínica Ambulatoria Amazónica SaludIntegral S.A.** (Puyo, Pastaza, Ecuador — escenario académico).
 > **Cubre:** Secciones **1, 2 y 3** de la Guía de Prácticas #01. **No incluye pruebas sobre sistemas**, conforme a la consigna.
 
@@ -10,7 +10,7 @@
 
 | Dato | Detalle |
 | :--- | :--- |
-| **Enlace al video** | 👉 **[PEGAR AQUÍ EL ENLACE DE TEAMS / ONEDRIVE]** *(con permiso de visualización para el docente)* |
+| **Enlace al video** | 👉 **[Ver grabación de la reunión (OneDrive / Stream)](https://ueaeduec-my.sharepoint.com/:v:/r/personal/as_rubiof_uea_edu_ec/_layouts/15/stream.aspx?id=%2Fpersonal%2Fas_rubiof_uea_edu_ec%2FDocuments%2FGrabaciones%2FSEGURIDAD%20INFORMATICS%20avance1-20270102_014917-Grabaci%C3%B3n%20de%20la%20reuni%C3%B3n.mp4&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&share=cQqpjRab1aJKQbrMfN4vQyjAEgUDSxjHkIq2fn2dZVzKkDpVGg)** *(con permiso de visualización para el docente)* |
 | **Duración estimada del guion** | ~5 min 50 s *(rango exigido: 5:00 a 7:00 minutos)* |
 | **Qué explica** | El caso (*SaludIntegral S.A.*, láminas 2–6), un riesgo prioritario (`R-01` ransomware, `NR = 20`, lámina 8) y su tratamiento (`respaldo 3-2-1 + EDR`, lámina 9) |
 
@@ -42,7 +42,7 @@
 | **Matriz y priorización de riesgos** | 3 | 11 amenazas, 7 atacantes, matriz 5×5 (14 riesgos), mapa de calor y priorización por horizontes en [Evidencia 04 (Parte 2)](./evidencias/04_tablas_controles_y_matriz_riesgos.md) | ✅ |
 | **Informe y evidencias** | 1 | [Informe PDF](./documento/INFORME_AVANCE_01_UEA.pdf) estructurado con referencias APA 7, resultados, conclusiones y evidencias legibles | ✅ |
 | **Diapositivas y guion** | 1 | [Diapositivas PDF](./presentacion/DIAPOSITIVAS_AVANCE_01.pdf) (10 láminas) y [Guion cronometrado](./guion-video/GUION_EXPOSICION_AVANCE_01.md) | ✅ |
-| **Video grabado (5–7 min)** | 1 | Guion listo; grabar usando las diapositivas y pegar el enlace arriba | ⏳ *Pendiente de grabar/enlazar* |
+| **Video grabado (5–7 min)** | 1 | [Grabación en OneDrive / Stream](https://ueaeduec-my.sharepoint.com/:v:/r/personal/as_rubiof_uea_edu_ec/_layouts/15/stream.aspx?id=%2Fpersonal%2Fas_rubiof_uea_edu_ec%2FDocuments%2FGrabaciones%2FSEGURIDAD%20INFORMATICS%20avance1-20270102_014917-Grabaci%C3%B3n%20de%20la%20reuni%C3%B3n.mp4&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&share=cQqpjRab1aJKQbrMfN4vQyjAEgUDSxjHkIq2fn2dZVzKkDpVGg); explica el caso, `R-01` y su tratamiento | ✅ |
 | **Repositorio y organización** | 1 | Estructura `documento/`, `presentacion/`, `guion-video/`, `evidencias/` y este README | ⏳ *Hacer push y verificar acceso público* |
 
 ---
@@ -59,8 +59,8 @@
 
 ## 4. Lista Final Antes de Entregar en el EVA
 
-- [ ] Grabé el video de **5 a 7 minutos** explicando el caso, el riesgo prioritario `R-01` y su tratamiento.
-- [ ] Subí el video a Teams/OneDrive con permiso de visualización para el docente y pegué el enlace arriba.
+- [x] Grabé el video de **5 a 7 minutos** explicando el caso, el riesgo prioritario `R-01` y su tratamiento.
+- [x] Subí el video a Teams/OneDrive con permiso de visualización para el docente y pegué el enlace arriba.
 - [ ] Hice `git push origin main` y verifiqué en ventana de incógnito que el repositorio público abre sin iniciar sesión.
 - [ ] Pegué en el campo **Texto en línea** del EVA el enlace directo a esta carpeta:
   `https://github.com/Sebaastianrubio/2627-SI-Rubio-Sebastian/tree/main/entregas/entrega-01-fundamentos-y-riesgos`

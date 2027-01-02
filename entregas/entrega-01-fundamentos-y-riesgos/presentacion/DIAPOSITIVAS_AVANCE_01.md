@@ -15,6 +15,7 @@ size: 16:9
 | **Alcance del Avance** | Secciones 1, 2 y 3 de la Guía de Prácticas #01 *(sin pruebas sobre sistemas)* |
 | **Estudiante** | Rubio Sebastián |
 | **Marco Normativo** | ISO/IEC 27001/27002:2022 · NIST CSF 2.0 · CIS Controls v8 · LOPDP Ecuador |
+| **Video de Exposición** | [Ver grabación en OneDrive / Stream (Entrega 01)](https://ueaeduec-my.sharepoint.com/:v:/r/personal/as_rubiof_uea_edu_ec/_layouts/15/stream.aspx?id=%2Fpersonal%2Fas_rubiof_uea_edu_ec%2FDocuments%2FGrabaciones%2FSEGURIDAD%20INFORMATICS%20avance1-20270102_014917-Grabaci%C3%B3n%20de%20la%20reuni%C3%B3n.mp4&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&share=cQqpjRab1aJKQbrMfN4vQyjAEgUDSxjHkIq2fn2dZVzKkDpVGg) |
 
 ---
 
@@ -139,6 +140,7 @@ size: 16:9
 | **Activos (Sección 1)** | El **46.7 %** de los activos (7 de 15) son críticos por contener datos especiales de salud y sostener la operación diaria. | Proteger prioritariamente `ACT-05` (Portal Web) y `ACT-01` (BD Clínica). |
 | **Controles (Sección 2)** | La alineación con ISO 27002, NIST CSF 2.0 y CIS IG1 permite cerrar brechas críticas sin requerir inversiones empresariales fuera de alcance PYME. | Verificar controles de desarrollo seguro en la capa web. |
 | **Riesgos (Sección 3)** | Los 4 riesgos críticos (`R-01` a `R-04`) se reducen drásticamente en `0–30 días` con **respaldos 3-2-1 offline, MFA y VLAN de invitados**. | **Entrega 02:** Evaluación controlada de vulnerabilidades web OWASP en `ACT-05`. |
+| **Video Exposición** | Grabación disponible con explicación del caso, riesgo prioritario `R-01` y su tratamiento. | [Abrir grabación en OneDrive / Stream](https://ueaeduec-my.sharepoint.com/:v:/r/personal/as_rubiof_uea_edu_ec/_layouts/15/stream.aspx?id=%2Fpersonal%2Fas_rubiof_uea_edu_ec%2FDocuments%2FGrabaciones%2FSEGURIDAD%20INFORMATICS%20avance1-20270102_014917-Grabaci%C3%B3n%20de%20la%20reuni%C3%B3n.mp4&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&share=cQqpjRab1aJKQbrMfN4vQyjAEgUDSxjHkIq2fn2dZVzKkDpVGg) |
 
 ---
 
